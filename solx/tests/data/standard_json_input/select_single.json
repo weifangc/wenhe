@@ -1,0 +1,26 @@
+{
+  "language": "Solidity",
+  "sources":
+  {
+    "SimpleContract":
+    {
+      "urls": [
+        "tests/data/contracts/solidity/SimpleContract.sol"
+      ]
+    }
+  },
+  "settings": {
+    "outputSelection": {
+      "*": {
+        "": [],
+        "SimpleLibrary": [
+          "evm.bytecode.object",
+          "evm.deployedBytecode.object"
+        ]
+      }
+    },
+    "metadata": {
+      "useLiteralContent": true
+    }
+  }
+}

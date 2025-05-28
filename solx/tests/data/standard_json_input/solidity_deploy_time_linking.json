@@ -13,13 +13,12 @@
     "outputSelection": {
       "*": {
         "": [
-          "ast"
         ],
         "*": [
-          "abi",
-          "evm.methodIdentifiers",
           "evm.bytecode.object",
-          "evm.deployedBytecode.object"
+          "evm.bytecode.linkReferences",
+          "evm.deployedBytecode.object",
+          "evm.deployedBytecode.linkReferences"
         ]
       }
     },
