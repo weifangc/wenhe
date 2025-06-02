@@ -12,7 +12,9 @@ fn default() -> anyhow::Result<()> {
 
     let result = crate::cli::execute_solx(args)?;
 
-    result.success();
+    result
+        .success()
+        .stdout(predicate::str::contains("Metadata").count(1));
 
     Ok(())
 }

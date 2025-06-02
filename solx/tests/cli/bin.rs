@@ -12,7 +12,9 @@ fn default() -> anyhow::Result<()> {
 
     let result = crate::cli::execute_solx(args)?;
 
-    result.success();
+    result
+        .success()
+        .stdout(predicate::str::contains("Binary").count(1));
 
     Ok(())
 }
@@ -30,6 +32,7 @@ fn deploy_time_linking() -> anyhow::Result<()> {
 
     result
         .success()
+        .stdout(predicate::str::contains("Binary").count(2))
         .stdout(predicate::str::contains("__$733ff2b5a7b9002c636c19ae8206a21f88$__").count(1));
 
     Ok(())
