@@ -29,7 +29,7 @@ fn standard_json() -> anyhow::Result<()> {
     let args = &[
         "--standard-json",
         crate::common::TEST_SOLIDITY_STANDARD_JSON_PATH,
-        "--storage-layout",
+        "--transient-storage-layout",
     ];
 
     let result = crate::cli::execute_solx(args)?;
